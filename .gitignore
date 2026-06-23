@@ -1,0 +1,7 @@
+# Proteus workspace files
+*.workspace
+
+# Arduino build files
+*.elf
+*.eep
+*.hex~
